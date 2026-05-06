@@ -22,7 +22,7 @@ import javax.inject.Inject;
         name = "Mint's Spell Warning",
         description = "Flashes when you have a cast-capable magic weapon equipped but no autocast selected"
 )
-public class MintsSpellWarning extends Plugin
+public class mintsspellwarning extends Plugin
 {
     @Provides
     ExampleConfig provideConfig(ConfigManager configManager)

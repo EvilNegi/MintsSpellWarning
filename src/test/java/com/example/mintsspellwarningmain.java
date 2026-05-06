@@ -3,11 +3,11 @@ package com.example;
 import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
-public class MintsSpellWarningMain
+public class mintsspellwarningmain
 {
 	public static void main(String[] args) throws Exception
 	{
-		ExternalPluginManager.loadBuiltin(MintsSpellWarning.class);
+		ExternalPluginManager.loadBuiltin(mintsspellwarning.class);
 		RuneLite.main(args);
 	}
 }
